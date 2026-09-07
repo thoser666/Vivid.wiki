@@ -7,12 +7,12 @@
 
 Die vollständige Dokumentation lebt im Repo und wird hierher gespiegelt:
 
-| Sprache | Handbuch |
-|---|---|
-| 🇩🇪 Deutsch | [docs/user-guide.md](https://github.com/thoser666/Vivid/blob/develop/docs/user-guide.md) |
-| 🇬🇧 English | [docs/user-guide.en.md](https://github.com/thoser666/Vivid/blob/develop/docs/user-guide.en.md) |
-| 🇫🇷 Français | [docs/user-guide.fr.md](https://github.com/thoser666/Vivid/blob/develop/docs/user-guide.fr.md) |
-| 🤖 Bot | [docs/ai-chat-bot.md](https://github.com/thoser666/Vivid/blob/develop/docs/ai-chat-bot.md) |
+| Sprache | Handbuch (Repo) | Wiki-Seite |
+|---|---|---|
+| 🇩🇪 Deutsch | [docs/user-guide.md](https://github.com/thoser666/Vivid/blob/develop/docs/user-guide.md) | Quick-Reference unten ↓ |
+| 🇬🇧 English | [docs/user-guide.en.md](https://github.com/thoser666/Vivid/blob/develop/docs/user-guide.en.md) | [User-Guide-EN](https://github.com/thoser666/Vivid.wiki/User-Guide-EN) |
+| 🇫🇷 Français | [docs/user-guide.fr.md](https://github.com/thoser666/Vivid/blob/develop/docs/user-guide.fr.md) | [User-Guide-FR](https://github.com/thoser666/Vivid.wiki/User-Guide-FR) |
+| 🤖 Bot | [docs/ai-chat-bot.md](https://github.com/thoser666/Vivid/blob/develop/docs/ai-chat-bot.md) | — |
 
 Weiteres: [README](https://github.com/thoser666/Vivid#readme) · [Tutorials](https://github.com/thoser666/Vivid/tree/develop/docs/tutorials) · [FAQ](https://github.com/thoser666/Vivid/blob/develop/docs/faq/common-issues.md) · [Troubleshooting](https://github.com/thoser666/Vivid/tree/develop/docs/troubleshooting) · [Releases](https://github.com/thoser666/Vivid/releases) · [Issues](https://github.com/thoser666/Vivid/issues)
 
@@ -54,7 +54,8 @@ Weiteres: [README](https://github.com/thoser666/Vivid#readme) · [Tutorials](htt
 
 > 🔄 **Dieser Wiki-Inhalt wird automatisch synchronisiert** (Workflow
 > `automation-wiki-sync.yml`): Bei jeder Änderung an den Handbüchern oder am
-> Bot-Code wird diese Seite aus dem Repo neu generiert. Der CI-Guard
-> `check_bot_commands_doc.sh` stellt sicher, dass jeder Bot-Befehl aus dem
-> Code in allen drei Handbuch-Sprachen dokumentiert ist — das Wiki kann also
-> nicht veralten. **Direkte Wiki-Edits werden beim nächsten Sync überschrieben.**
+> Bot-Code werden alle Seiten (Home, User-Guide-EN, User-Guide-FR) aus dem
+> Repo neu generiert. Der CI-Guard `check_bot_commands_doc.sh` stellt sicher,
+> dass jeder Bot-Befehl aus dem Code in allen drei Handbuch-Sprachen
+> dokumentiert ist — das Wiki kann also nicht veralten. **Direkte Wiki-Edits
+> werden beim nächsten Sync überschrieben.**
