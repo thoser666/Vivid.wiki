@@ -1,22 +1,24 @@
+<!-- 🤖 AUTO-GENERIERT von scripts/sync_wiki.sh — NICHT im Wiki editieren.
+     Änderungen bitte in docs/user-guide.md (Source of Truth) machen. -->
+
 # Vivid Wiki 📚
 
-> **🤖 Diese Seite wird automatisch gepflegt** (Wiki-Sync-Guard in der Vivid-CI).
-> Die vollständige, immer aktuelle Dokumentation lebt im Repo:
-> [docs/user-guide.md](https://github.com/thoser666/Vivid/blob/develop/docs/user-guide.md) —
-> alle Wiki-Inhalte werden daraus generiert. **Nicht direkt hier editieren** (Änderungen werden überschrieben).
+**Mobile IRL-Streaming-App** — Android-Umsetzung von [Moblin](https://github.com/eerimoq/moblin).
 
-## Inhalte
+Die vollständige Dokumentation lebt im Repo und wird hierher gespiegelt:
 
-| Seite | Inhalt |
+| Sprache | Handbuch |
 |---|---|
-| [Bedienungsanleitung (DE)](https://github.com/thoser666/Vivid/blob/develop/docs/user-guide.md) | Vollständiges Handbuch auf Deutsch |
-| [User Guide (EN)](https://github.com/thoser666/Vivid/blob/develop/docs/user-guide.en.md) | English user guide |
-| [Guide utilisateur (FR)](https://github.com/thoser666/Vivid/blob/develop/docs/user-guide.fr.md) | Guide en français |
-| [AI-Chat-Bot](https://github.com/thoser666/Vivid/blob/develop/docs/ai-chat-bot.md) | Bot-Befehle, Betriebsmodi, KI-Setup |
+| 🇩🇪 Deutsch | [docs/user-guide.md](https://github.com/thoser666/Vivid/blob/develop/docs/user-guide.md) |
+| 🇬🇧 English | [docs/user-guide.en.md](https://github.com/thoser666/Vivid/blob/develop/docs/user-guide.en.md) |
+| 🇫🇷 Français | [docs/user-guide.fr.md](https://github.com/thoser666/Vivid/blob/develop/docs/user-guide.fr.md) |
+| 🤖 Bot | [docs/ai-chat-bot.md](https://github.com/thoser666/Vivid/blob/develop/docs/ai-chat-bot.md) |
 
-## Alle Bot-Befehle (Auto-Sync aus `BotCommandProcessor.dispatch()`)
+Weiteres: [README](https://github.com/thoser666/Vivid#readme) · [Tutorials](https://github.com/thoser666/Vivid/tree/develop/docs/tutorials) · [FAQ](https://github.com/thoser666/Vivid/blob/develop/docs/faq/common-issues.md) · [Troubleshooting](https://github.com/thoser666/Vivid/tree/develop/docs/troubleshooting) · [Releases](https://github.com/thoser666/Vivid/releases) · [Issues](https://github.com/thoser666/Vivid/issues)
 
-> Generiert am 2026-09-07 · Source of Truth: [`BotCommandProcessor.kt`](https://github.com/thoser666/Vivid/blob/develop/feature-chat/src/main/java/com/vivid/feature/chat/bot/BotCommandProcessor.kt) · CI-Guard: [`check_bot_commands_doc.sh`](https://github.com/thoser666/Vivid/blob/develop/scripts/check_bot_commands_doc.sh)
+---
+
+## Quick-Reference: Alle Bot-Befehle
 
 | Befehl | Wer? | Wirkung |
 |---|---|---|
@@ -33,6 +35,8 @@
 | `!stop` / `!end` | Owner | Stream stoppen |
 | `!diag` / `!status` | Owner | Diagnose-Lauf |
 | `!ask <frage>` | Owner | Frage an die Owner-KI |
+| `!testalert <type>` | Owner | Test-Alert für das Overlay |
+| `!torch` | Owner | Taschenlampe umschalten |
 | `!fix` | Owner | Auto-fixbare Probleme beheben |
 | `!filter <name>` | Owner | Video-Effekt umschalten/anzeigen |
 | `!boost` | Owner | Low-Light-Boost umschalten |
@@ -42,25 +46,15 @@
 | `!poll <frage> \| <A> \| <B> [\| <C> [\| <D>]]` | Owner | Chat-Umfrage starten (2–4 Optionen) |
 | `!vote <nummer\|text>` | Alle | Stimme in der aktiven Umfrage abgeben |
 | `!pollend` / `!endpoll` | Owner | Umfrage beenden + Ergebnis bekanntgeben |
-| `!testalert <type>` | Owner | Test-Alert für das Overlay |
-| `!torch` | Owner | Taschenlampe umschalten |
 | `!ban <user>` | Owner | Viewer verbannen |
 | `!timeout <user> <min?>` | Owner | Viewer timeouten |
 | `!delete <count?>` | Owner | Nachrichten löschen |
 
-> **PREFIX-Scope** (Koexistenz): `!v!help`, `!v!uptime`, … (Präfix `v` = Standard).
-> Befehle sind case-insensitive und können mitten in der Nachricht stehen (`@vividbot !help`).
+---
 
-## Warum keine eigenen Wiki-Artikel?
-
-Damit Doku **niemals veraltet**: Das Repo hat CI-Guards, die garantieren, dass
-jeder Bot-Befehl aus dem Code in **allen drei Sprachen** des Handbuchs
-dokumentiert ist (`scripts/check_bot_commands_doc.sh` im Pre-Push-Gate + CI).
-Das Wiki spiegelt genau diese Inhalte — eine zweite zu pflegende Kopie würde
-das Drift-Problem zurückbringen.
-
-Weitere Links: [README](https://github.com/thoser666/Vivid#readme) ·
-[Releases](https://github.com/thoser666/Vivid/releases) ·
-[Issues](https://github.com/thoser666/Vivid/issues) ·
-[Discussions](https://github.com/thoser666/Vivid/discussions) ·
-[Privacy](https://github.com/thoser666/Vivid/blob/develop/PRIVACY.md)
+> 🔄 **Dieser Wiki-Inhalt wird automatisch synchronisiert** (Workflow
+> `automation-wiki-sync.yml`): Bei jeder Änderung an den Handbüchern oder am
+> Bot-Code wird diese Seite aus dem Repo neu generiert. Der CI-Guard
+> `check_bot_commands_doc.sh` stellt sicher, dass jeder Bot-Befehl aus dem
+> Code in allen drei Handbuch-Sprachen dokumentiert ist — das Wiki kann also
+> nicht veralten. **Direkte Wiki-Edits werden beim nächsten Sync überschrieben.**
