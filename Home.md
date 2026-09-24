@@ -14,7 +14,7 @@ Die vollständige Dokumentation lebt im Repo und wird hierher gespiegelt:
 | 🇫🇷 Français | [docs/user-guide.fr.md](https://github.com/thoser666/Vivid/blob/develop/docs/user-guide.fr.md) | [User-Guide-FR](https://github.com/thoser666/Vivid.wiki/User-Guide-FR) |
 | 🤖 Bot | [docs/ai-chat-bot.md](https://github.com/thoser666/Vivid/blob/develop/docs/ai-chat-bot.md) | — |
 
-Weiteres: [README](https://github.com/thoser666/Vivid#readme) · [Tutorials](https://github.com/thoser666/Vivid/tree/develop/docs/tutorials) · [FAQ](https://github.com/thoser666/Vivid/blob/develop/docs/faq/common-issues.md) · [Troubleshooting](https://github.com/thoser666/Vivid/tree/develop/docs/troubleshooting) · [Releases](https://github.com/thoser666/Vivid/releases) · [Issues](https://github.com/thoser666/Vivid/issues)
+Weiteres: [README](https://github.com/thoser666/Vivid#readme) · [Tutorials](https://github.com/thoser666/Vivid/tree/develop/docs/tutorials) · [FAQ](https://github.com/thoser666/Vivid/blob/develop/docs/faq/common-issues.md) · [Troubleshooting](https://github.com/thoser666/Vivid/tree/develop/docs/troubleshooting) · [Sentry-Ops](https://github.com/thoser666/Vivid.wiki/Sentry-Ops) · [Releases](https://github.com/thoser666/Vivid/releases) · [Issues](https://github.com/thoser666/Vivid/issues)
 
 ---
 
