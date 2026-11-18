@@ -72,6 +72,18 @@ Details stehen in den am Ende verlinkten Repo-Dokus.
   `sentry.properties`, Scope `org:ci`) — bewusst **ohne Lesescopes** und
   strikt getrennt vom Stats-Lese-Token: getrennte Tokens, getrennte Scopes,
   getrennte Lebensdauern.
+- **Lokal nur per Opt-in:** `./gradlew :app:assembleStandardRelease
+  -PsentryUpload=true`. Nötig sind der Opt-in **und** ein `auth.token` in der
+  gitignoreden `sentry.properties` (dieselbe Datei liefert
+  `defaults.org`/`defaults.project`); ohne `-P` lädt ein debug-signierter
+  lokaler Build **nicht** hoch.
+- Guard M1 prüft die drei Teile (CI-Env, Opt-in, Token-Datei) einzeln,
+  Selbsttest-Mutationen T3/T8/T9 decken sie ab.
+- **Ohne Token** bleibt das Flag aus und `assembleStandardRelease` läuft
+  durch — der Build ist dann obfuskiert und Sentry kann `r8-map-id-…`-Frames
+  nicht auflösen (genau das Bild aus #443). **Mit Token** hängt
+  `uploadSentryProguardMappings<Variante>` am Release-Build; die Datei liegt
+  als `app/build/outputs/mapping/<variante>/mapping.txt` bereit.
 
 ### 🔁 Watchdog (Crash → GitHub-Issue)
 
